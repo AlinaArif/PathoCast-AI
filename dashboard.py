@@ -10,6 +10,19 @@ try:
 except Exception:
     HAS_PLOTLY = False
 
+
+def resolve_data_path(rel_path: str) -> Path:
+    base = Path(__file__).resolve().parent
+    candidates = [
+        base / rel_path,
+        base / Path(rel_path).name,
+        base.parent / rel_path,
+    ]
+    for c in candidates:
+        if c.exists():
+            return c
+    return candidates[0]
+
 st.set_page_config(
     page_title="PathoCast AI",
     page_icon="🧬",
