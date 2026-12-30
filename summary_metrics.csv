@@ -1,0 +1,8 @@
+organism,model,n_train,n_test,accuracy,f1,roc_auc,track,note
+Escherichia coli,LogisticRegression,1133,317,0.6972,0.625,0.746,genotype_100pct,Complete genotype coverage
+Escherichia coli,RandomForest,1133,317,0.7413,0.7029,0.7071,genotype_100pct,Complete genotype coverage
+Klebsiella pneumoniae,LogisticRegression,889,216,0.5463,0.595,0.7447,genotype_subset,Partial genotype coverage
+Klebsiella pneumoniae,RandomForest,889,216,0.75,0.8163,0.8098,genotype_subset,Partial genotype coverage
+Klebsiella pneumoniae,LogisticRegression,984,241,0.8299,0.8877,0.8235,metadata_baseline,All K. pneumoniae rows (no genotype required)
+Klebsiella pneumoniae,RandomForest,984,241,0.7884,0.8661,0.7506,metadata_baseline,All K. pneumoniae rows (no genotype required)
+Acinetobacter baumannii,N/A,146,32,,,,caveat_only,Test rows are all resistant (S = 0); AUC undefined
